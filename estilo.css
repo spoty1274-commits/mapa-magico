@@ -45,7 +45,6 @@ label.marca { display: flex; align-items: center; gap: 11px; min-height: 44px; m
 /* ---------- Cabecera y pestañas ---------- */
 #cabecera { grid-area: 1 / 1; display: flex; align-items: center; justify-content: space-between; padding: 18px 20px 12px; }
 #cabecera h1 { font-size: 34px; line-height: 1; }
-#cabecera p { margin-top: 3px; color: var(--suave); font-size: 15px; }
 #b-ayuda { width: 44px; padding: 0; border-radius: 50%; font-size: 20px; }
 #pestanas { grid-area: 2 / 1; display: grid; grid-template-columns: repeat(4, 1fr); padding: 0 12px; border-bottom: 1px solid var(--pino3); }
 #pestanas button { display: grid; justify-items: center; gap: 3px; padding: 9px 0 8px; border-radius: 10px 10px 0 0; background: none; color: var(--suave); font-size: 15px; font-weight: 500; line-height: 1; }
@@ -293,7 +292,6 @@ dt { font-weight: 700; }
   #mapa { position: fixed; inset: 0 0 var(--barra); }
   #cabecera { position: fixed; z-index: 6; left: 10px; top: calc(10px + env(safe-area-inset-top)); gap: 6px; padding: 3px 3px 3px 15px; border-radius: 25px; background: var(--pino); box-shadow: 0 2px 10px #0007; }
   #cabecera h1 { font-size: 21px; }
-  #cabecera p { margin: 0; font-size: 12.5px; line-height: 1.1; }
   #pestanas { position: fixed; z-index: 8; inset: auto 0 0; height: var(--barra); padding: 0 6px env(safe-area-inset-bottom); border: 0; border-top: 1px solid var(--pino3); background: var(--pino); }
   #pestanas button { border-radius: 0; font-size: 14px; }
   #pestanas [aria-current] { box-shadow: inset 0 3px var(--mostaza); }
